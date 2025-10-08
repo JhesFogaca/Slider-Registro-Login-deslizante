@@ -17,3 +17,7 @@ Como ainda estou no começo da minha jornada em Frontend (migrando de Gestão Co
 1. Faça o download ou clone este repositório:
    ```bash
    git clone https://github.com/JhesFogaca
+
+<img width="916" height="599" alt="Captura de tela 2025-10-08 001409" src="https://github.com/user-attachments/assets/b4a2fdeb-dc15-45d0-b84a-6cddd068848e" />
+
+<img width="899" height="606" alt="Captura de tela 2025-10-08 001420" src="https://github.com/user-attachments/assets/e69510ce-5c8f-4d95-aa73-2750d3741ddf" />
